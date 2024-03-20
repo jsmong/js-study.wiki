@@ -1,4 +1,4 @@
-# commit convention
+# Commit Convention
 * 🎨feat : 기능 추가 및 개선
 * 🐛fix : 오류 수정
 * 💄style : 코드의 수정이 없는 문자포멧팅
